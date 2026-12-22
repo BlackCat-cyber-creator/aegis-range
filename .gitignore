@@ -1,0 +1,25 @@
+# Upstream engine checkout (fetched by scripts/setup.ps1, never committed here)
+artex/
+
+# Secrets and runtime data
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+
+# Wrapper output: backups (DB dump, keys, traffic), evidence, reports
+backups/
+reports/
+data/
+*.har
+
+# Filled-in per-client copies (never commit client scope/contacts)
+ENGAGEMENT-*.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

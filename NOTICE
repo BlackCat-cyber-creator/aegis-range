@@ -1,0 +1,15 @@
+Aegis Range — zero-trust operator wrapper for the ARTEX pentest workstation.
+Copyright (C) 2026 Aegis Range contributors.
+
+Upstream engine: ARTEX
+  https://github.com/BaaRai/ARTEX
+  Copyright (C) the ARTEX authors and contributors
+  Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+ARTEX source code is NOT included in this repository. `scripts/setup.ps1` fetches it from
+upstream at the pinned release tag. This repository contains only the wrapper scripts,
+documentation and templates, which are licensed under the GNU Affero General Public License
+v3.0 (see LICENSE).
+
+Aegis Range is an independent wrapper and is not affiliated with or endorsed by the
+ARTEX maintainers.
