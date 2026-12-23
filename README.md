@@ -1,8 +1,8 @@
 # Aegis Range
 
-**A zero-trust operator wrapper for LLM-driven, authorized security engagements — built on the open-source [ARTEX](https://github.com/BaaRai/ARTEX) engine.**
+**LLM-driven red-team engine: planner/workers, disposable Docker workers, egress allowlist, recording MITM proxy, approval queue and budgets — with guarded defaults, a setup bootstrap, PowerShell operator CLI (doctor pre-flight audit, backup/restore, check-upstream drift watch), rules-of-engagement templates and supply-chain/backdoor checks.**
 
-Aegis Range wraps ARTEX (pinned at **v0.7.2**) with guarded defaults, an operator CLI, backup/restore handoff, upstream drift checks and engagement-governance templates, so a self-hosted, agent-driven pentest workstation is safer to point at an authorized scope.
+Aegis Range wraps an LLM-driven, authorized security-engagement engine with guarded defaults, an operator CLI, backup/restore handoff, upstream drift checks and engagement-governance templates, so a self-hosted, agent-driven pentest workstation is safer to point at an authorized scope.
 
 > **Authorized use only.** Run this only against systems you own or have **written authorization** to test (signed SOW, pentest contract or bug-bounty scope). Fill in [`ENGAGEMENT.md`](ENGAGEMENT.md) before creating any task, and keep signed authorizations outside this repository.
 
